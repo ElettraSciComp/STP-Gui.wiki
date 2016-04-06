@@ -22,7 +22,7 @@ The installer for each of these tools is not included into the .zip file of the 
 
 **Hardware requirements**
 
-NVidia GPU CUDA-compliant is required to exploit the features provided by the ASTRA toolbox (https://astra-toolbox.readthedocs.org). For the adequate models please refer to the ASTRA documentation. Without a CUDA-compliant GPU the software runs correctly but only one CPU-based reconstruction algorithm is available.
+NVidia GPU CUDA-compliant is required to exploit the features provided by the ASTRA toolbox (https://astra-toolbox.readthedocs.org). For an adequate model please refer to the ASTRA documentation. Without a CUDA-compliant GPU the software runs correctly but only one CPU-based reconstruction algorithm is available.
 
 **Credits**
 
