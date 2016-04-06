@@ -1,6 +1,6 @@
 ### SYRMEP Tomo Project
 
-SYRMEP Tomo Project has been developed for the users of the SYRMEP beamline of the Elettra synchrotron facility (http://www.elettra.eu) to perform the digital image processing required by parallel beam propagation-based phase contrast CT experiments. The underlying idea is to let users perform post-beamtime optimization, fine tuning and/or additional research with common hardware at their home institution. The software has been also developed for teaching and educational purposes.
+SYRMEP Tomo Project has been developed for the users of the SYRMEP beamline of the Elettra synchrotron facility (http://www.elettra.eu) to perform the digital image processing required by parallel beam propagation-based phase contrast CT experiments. The underlying idea is to let users perform post-beamtime optimization, fine tuning and/or additional research with common hardware at their home institution. The software has been also developed for teaching and educational purposes. The software is available only for Windows 64-bit machines.
 
 **References**
 
