@@ -26,4 +26,4 @@ NVidia GPU CUDA-compliant is required to exploit the features provided by the AS
 
 **Credits**
 
-The software has been developed in collaboration with the University of Trieste (http://www.units.it) and CNR Nanotec (http://www.nanotec.cnr.it) and it is powered by the open source projects ASTRA-toolbox (https://astra-toolbox.readthedocs.org) and TomoPy (https://tomopy.readthedocs.org).
+The software has been developed in collaboration with the University of Trieste (http://www.units.it) and CNR Nanotec (http://www.nanotec.cnr.it). STP is powered by the open source projects ASTRA-toolbox (https://astra-toolbox.readthedocs.org) and TomoPy (https://tomopy.readthedocs.org).
