@@ -8,7 +8,7 @@ If you use this software please cite: F. Brun et al., Enhanced and Flexible Soft
 
 **Installation**
 
-No installation required. The software is portable. Decompress the .zip file and run the .exe. The .zip file can be downloaded from the Releases section of this GitHub repository (https://github.com/ElettraSciComp/STP-Gui/releases/)
+No installation required. The software is portable. Decompress the .zip file and run the .exe. The .zip file can be downloaded from the Releases section of this GitHub repository (https://github.com/ElettraSciComp/STP-Gui/releases/).
 
 **Software requirements**
 
@@ -18,11 +18,11 @@ In most of the machines, the software runs without performing additional install
 * VC++ 2008 Redistributable x64 (https://www.microsoft.com/en-us/download/details.aspx?id=15336)
 * VC++ 2010 Redistributable x64 (https://www.microsoft.com/en-us/download/details.aspx?id=14632) 
 
-The installer for each of these tools is not included into the .zip file of the SYRMEP Tomo Project:
+The installer for each of these tools is not included into the .zip file of the SYRMEP Tomo Project.
 
 **Hardware requirements**
 
-NVidia GPU CUDA-compliant is required to exploit the features provided by the ASTRA toolbox (https://astra-toolbox.readthedocs.org). For an adequate model please refer to the ASTRA documentation. Without a CUDA-compliant GPU the software runs correctly but only one CPU-based reconstruction algorithm is available.
+NVidia GPU CUDA-compliant card is required to exploit the features provided by the ASTRA toolbox (https://astra-toolbox.readthedocs.org). For an adequate model please refer to the ASTRA documentation. Without a CUDA-compliant GPU the software runs correctly but only CPU-based reconstruction algorithms are available.
 
 **Credits**
 
