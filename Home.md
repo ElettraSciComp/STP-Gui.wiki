@@ -1,6 +1,6 @@
 ### SYRMEP Tomo Project (STP)
 
-SYRMEP Tomo Project (STP) has been developed for the users of the SYRMEP beamline of the Elettra synchrotron facility (http://www.elettra.eu) to perform the digital image processing required by parallel beam propagation-based phase contrast CT experiments. The underlying idea is to let users perform post-beamtime optimization, fine tuning and/or additional research with common hardware at their home institution. The software has been also developed for teaching and educational purposes. SYRMEP Tomo Project is available only for Windows 64-bit machines.
+SYRMEP Tomo Project (STP) has been developed for the users of the SYRMEP beamline of the Elettra synchrotron facility (http://www.elettra.eu) to perform the digital image processing required by parallel beam propagation-based phase contrast CT experiments. The underlying idea is to let users perform post-beamtime optimization, fine tuning and/or additional tests with common hardware at their home institution. The software has been also developed for teaching and educational purposes. SYRMEP Tomo Project is available only for Windows 64-bit machines.
 
 **References**
 
@@ -26,4 +26,4 @@ NVidia GPU CUDA-compliant card is required to exploit the features provided by t
 
 **Credits**
 
-The software has been developed in collaboration with the University of Trieste (http://www.units.it) and CNR Nanotec (http://www.nanotec.cnr.it). STP is powered by the open source projects ASTRA-toolbox (https://astra-toolbox.readthedocs.org) and TomoPy (https://tomopy.readthedocs.org).
+The software has been developed in collaboration with the University of Trieste (http://www.units.it) and CNR Nanotec (http://www.nanotec.cnr.it) and it is powered by the open source projects ASTRA-toolbox (https://astra-toolbox.readthedocs.org) and TomoPy (https://tomopy.readthedocs.org).
